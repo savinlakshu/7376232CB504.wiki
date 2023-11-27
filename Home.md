@@ -24,5 +24,7 @@ TASK 9: USING POSTMAN
 ![image](https://github.com/savinlakshu/7376232CB504/assets/147715601/e2c79739-794b-4231-a5eb-39198dc29d69)
 TASK 10: USING POST COMMAND IN POSTMAN
 ![image](https://github.com/savinlakshu/7376232CB504/assets/147715601/9480d0e4-7e4a-4ad8-a204-cdc7d5272728)
+TASK 11: DATA INSERTED IN MONGO DB
+![image](https://github.com/savinlakshu/7376232CB504/assets/147715601/396ed3f1-e7f1-49df-96e5-8896c3c7644a)
 
 
