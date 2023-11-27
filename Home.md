@@ -7,3 +7,4 @@ Welcome to the 7376232CB504 wiki!
 ![image](https://github.com/savinlakshu/7376232CB504/assets/147715601/0187858d-3117-4103-8872-93f084cf2ade)
 
 ![image](https://github.com/savinlakshu/7376232CB504/assets/147715601/f22d8c3e-f133-44d8-9003-b3148a5af862)
+![image](https://github.com/savinlakshu/7376232CB504/assets/147715601/0b683ab4-3352-4e71-abc0-5fab70a79e04)
