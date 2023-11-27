@@ -20,3 +20,6 @@ TASK 7: CREATING MEANSTACK APP
 TASK 8: CONNECTED TO DATABASE
 ![image](https://github.com/savinlakshu/7376232CB504/assets/147715601/869d1654-3c78-4803-a2ae-a4931b3d1af0)
 ![image](https://github.com/savinlakshu/7376232CB504/assets/147715601/0b683ab4-3352-4e71-abc0-5fab70a79e04)
+TASK 9: USING POSTMAN
+![image](https://github.com/savinlakshu/7376232CB504/assets/147715601/e2c79739-794b-4231-a5eb-39198dc29d69)
+
